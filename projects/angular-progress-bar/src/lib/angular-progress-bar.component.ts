@@ -15,12 +15,12 @@ import { Component, Input } from '@angular/core';
           text-align: center;
         }
         .progress-inner {
-          min-width: 15%;
           min-height:18px;
           white-space: nowrap;
           overflow: hidden;
           padding: 0px;
           border-radius: 20px;
+        }
   `],
   template:
   `
